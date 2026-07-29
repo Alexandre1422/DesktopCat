@@ -1,0 +1,8 @@
+# Fichiers de compilation
+[Bb]in/
+[Oo]bj/
+
+# Dossier Visual Studio
+.vs/
+*.user
+*.suo
