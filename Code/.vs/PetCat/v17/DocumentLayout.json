@@ -1,0 +1,114 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\coute\\source\\repos\\PetCat\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B91E2383-6225-40B7-BF25-3765035A74E1}|PetCat\\PetCat.csproj|c:\\users\\coute\\source\\repos\\petcat\\petcat\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B91E2383-6225-40B7-BF25-3765035A74E1}|PetCat\\PetCat.csproj|solutionrelative:petcat\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B91E2383-6225-40B7-BF25-3765035A74E1}|PetCat\\PetCat.csproj|c:\\users\\coute\\source\\repos\\petcat\\petcat\\petcat.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{B91E2383-6225-40B7-BF25-3765035A74E1}|PetCat\\PetCat.csproj|solutionrelative:petcat\\petcat.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B91E2383-6225-40B7-BF25-3765035A74E1}|PetCat\\PetCat.csproj|c:\\users\\coute\\source\\repos\\petcat\\petcat\\petcat.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B91E2383-6225-40B7-BF25-3765035A74E1}|PetCat\\PetCat.csproj|solutionrelative:petcat\\petcat.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B91E2383-6225-40B7-BF25-3765035A74E1}|PetCat\\PetCat.csproj|c:\\users\\coute\\source\\repos\\petcat\\petcat\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B91E2383-6225-40B7-BF25-3765035A74E1}|PetCat\\PetCat.csproj|solutionrelative:petcat\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B91E2383-6225-40B7-BF25-3765035A74E1}|PetCat\\PetCat.csproj|c:\\users\\coute\\source\\repos\\petcat\\petcat\\properties\\resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{B91E2383-6225-40B7-BF25-3765035A74E1}|PetCat\\PetCat.csproj|solutionrelative:petcat\\properties\\resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B91E2383-6225-40B7-BF25-3765035A74E1}|PetCat\\PetCat.csproj|C:\\Users\\coute\\source\\repos\\PetCat\\petcat\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B91E2383-6225-40B7-BF25-3765035A74E1}|PetCat\\PetCat.csproj|solutionrelative:petcat\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PetCat.csproj",
+              "DocumentMoniker": "C:\\Users\\coute\\source\\repos\\PetCat\\PetCat\\PetCat.csproj",
+              "RelativeDocumentMoniker": "PetCat\\PetCat.csproj",
+              "ToolTip": "C:\\Users\\coute\\source\\repos\\PetCat\\PetCat\\PetCat.csproj",
+              "RelativeToolTip": "PetCat\\PetCat.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-23T00:50:24.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PetCat",
+              "DocumentMoniker": "C:\\Users\\coute\\source\\repos\\PetCat\\PetCat\\PetCat.csproj",
+              "RelativeDocumentMoniker": "PetCat\\PetCat.csproj",
+              "ToolTip": "C:\\Users\\coute\\source\\repos\\PetCat\\PetCat\\PetCat.csproj",
+              "RelativeToolTip": "PetCat\\PetCat.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-23T00:37:50.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Resources.resx",
+              "DocumentMoniker": "C:\\Users\\coute\\source\\repos\\PetCat\\PetCat\\Properties\\Resources.resx",
+              "RelativeDocumentMoniker": "PetCat\\Properties\\Resources.resx",
+              "ToolTip": "C:\\Users\\coute\\source\\repos\\PetCat\\PetCat\\Properties\\Resources.resx",
+              "RelativeToolTip": "PetCat\\Properties\\Resources.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-12-22T10:54:58.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\coute\\source\\repos\\PetCat\\PetCat\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "PetCat\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\coute\\source\\repos\\PetCat\\PetCat\\Form1.Designer.cs",
+              "RelativeToolTip": "PetCat\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T14:59:05.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\coute\\source\\repos\\PetCat\\PetCat\\Form1.cs",
+              "RelativeDocumentMoniker": "PetCat\\Form1.cs",
+              "ToolTip": "C:\\Users\\coute\\source\\repos\\PetCat\\PetCat\\Form1.cs",
+              "RelativeToolTip": "PetCat\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAP0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T14:39:16.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs [Conception]",
+              "DocumentMoniker": "C:\\Users\\coute\\source\\repos\\PetCat\\PetCat\\Form1.cs",
+              "RelativeDocumentMoniker": "PetCat\\Form1.cs",
+              "ToolTip": "C:\\Users\\coute\\source\\repos\\PetCat\\PetCat\\Form1.cs [Conception]",
+              "RelativeToolTip": "PetCat\\Form1.cs [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T14:35:24.244Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

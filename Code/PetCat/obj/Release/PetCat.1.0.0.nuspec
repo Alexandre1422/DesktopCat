@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>PetCat</id>
+    <version>1.0.0</version>
+    <authors>PetCat</authors>
+    <description>Package Description</description>
+    <repository type="git" />
+    <dependencies>
+      <group targetFramework="net8.0-windows7.0" />
+    </dependencies>
+    <frameworkReferences>
+      <group targetFramework="net8.0-windows7.0">
+        <frameworkReference name="Microsoft.WindowsDesktop.App.WindowsForms" />
+      </group>
+    </frameworkReferences>
+    <contentFiles>
+      <files include="any/net8.0-windows7.0/chat_icone.ico" buildAction="Content" />
+    </contentFiles>
+  </metadata>
+  <files>
+    <file src="C:\Users\coute\source\repos\PetCat\PetCat\bin\Release\net8.0-windows\PetCat.runtimeconfig.json" target="lib\net8.0-windows7.0\PetCat.runtimeconfig.json" />
+    <file src="C:\Users\coute\source\repos\PetCat\PetCat\bin\Release\net8.0-windows\PetCat.dll" target="lib\net8.0-windows7.0\PetCat.dll" />
+    <file src="C:\Users\coute\source\repos\PetCat\PetCat\chat_icone.ico" target="content\chat_icone.ico" />
+    <file src="C:\Users\coute\source\repos\PetCat\PetCat\chat_icone.ico" target="contentFiles\any\net8.0-windows7.0\chat_icone.ico" />
+  </files>
+</package>
